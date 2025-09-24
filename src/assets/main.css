@@ -1,0 +1,109 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-regal-blue: #243c5a;
+  --color-nft-dark: #24252d;
+  --color-nft-gray-1: #e3e1e3;
+  --color-nft-gray-2: #888888;
+  --color-nft-gray-3: #4f4f4f;
+  --color-nft-black-1: #2d2e36;
+  --color-nft-black-2: #1b1a21;
+  --color-nft-black-3: #2a2d3a;
+  --color-nft-black-4: #24252d;
+  --color-nft-red-violet: #da18a3;
+  --color-file-active: #2196f3;
+  --color-file-accept: #00e676;
+  --color-file-reject: #ff1744;
+  --color-overlay-black: rgba(0, 0, 0, 0.8);
+  --breakpoint-large: 1600px;
+  --breakpoint-normal: 1200px;
+  --breakpoint-small: 800px;
+}
+
+/* Generate Tailwind utilities for custom colors */
+@utility bg-nft-gray-1 {
+  background-color: var(--color-nft-gray-1);
+}
+@utility bg-nft-dark {
+  background-color: var(--color-nft-dark);
+}
+@utility bg-nft-black-3 {
+  background-color: var(--color-nft-black-3);
+}
+@utility bg-nft-black-2 {
+  background-color: var(--color-nft-black-2);
+}
+@utility bg-nft-gray-2 {
+  background-color: var(--color-nft-gray-2);
+}
+@utility bg-nft-black-4 {
+  background-color: var(--color-nft-black-4);
+}
+@utility text-nft-black-1 {
+  color: var(--color-nft-black-1);
+}
+@utility text-nft-gray-1 {
+  color: var(--color-nft-gray-1);
+}
+@utility text-nft-gray-2 {
+  color: var(--color-nft-gray-2);
+}
+@utility text-file-active {
+  color: var(--color-file-active);
+}
+@utility text-regal-blue {
+  color: var(--color-regal-blue);
+}
+@utility border-nft-gray-1 {
+  border-color: var(--color-nft-gray-1);
+}
+@utility border-nft-black-2 {
+  border-color: var(--color-nft-black-2);
+}
+@utility border-nft-gray-2 {
+  border-color: var(--color-nft-gray-2);
+}
+@utility border-nft-black-3 {
+  border-color: var(--color-nft-black-3);
+}
+@utility border-file-active {
+  border-color: var(--color-file-active);
+}
+@utility border-regal-blue {
+  border-color: var(--color-regal-blue);
+}
+
+#nprogress .bar {
+  position: fixed;
+  z-index: 1031;
+  top: 0;
+  left: 0;
+  background-color: var(--color-file-active); /* #2196f3 */
+  width: 100%;
+  height: 3px;
+}
+
+/* Default Scrollbar (Light Mode) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4c4c4;
+  border-radius: 4px;
+}
+
+/* Dark Mode Scrollbar */
+.dark ::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #444;
+}
